@@ -123,3 +123,5 @@ MonoBehaviour:
   player: {fileID: 0}
   theMap: {fileID: 0}
   playerPrefab: {fileID: 8552753122324640389, guid: de03d91739cafd446a7c946e427ddae1, type: 3}
+  areaExits:
+  - {fileID: 0}
