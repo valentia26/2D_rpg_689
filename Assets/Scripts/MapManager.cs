@@ -19,6 +19,10 @@ public class MapManager : MonoBehaviour
     private AreaExit[] areaExits;
     public AreaExit[] AreaExits { get { return areaExits; } }
 
+    [SerializeField]
+    private Hero[] heroes;
+    public Hero[] Heroes { get { return heroes; } set { heroes = value; } }
+
     public Player FindPlayer()
     {
         return FindAnyObjectByType<Player>();
@@ -58,4 +62,5 @@ public class MapManager : MonoBehaviour
         player.transform.position = areaExits[id].SpawnPoint.transform.position;
         Setting.isWarping = false;
     }
+   
 }
