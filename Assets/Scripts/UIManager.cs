@@ -71,11 +71,14 @@ public class UIManager : MonoBehaviour
         }
 
     }
-        public void ToggleMainPanel(bool flag)
+    public void ToggleMainPanel(bool flag)
     {
         if (flag)
-            UpdateHeroStatsPanel();
-
+        { UpdateHeroStatsPanel();
+        MapManager.instance.Player.CanMove = false;
+        }
+        else
+            MapManager.instance.Player.CanMove = true;
         mainPanel.SetActive(flag);
     }
 

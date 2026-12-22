@@ -18,10 +18,14 @@ public class Player : MonoBehaviour
     private Animator anim;
     public static Player instance;
 
+    private bool canMove;
+    public bool CanMove { get { return canMove; } set { canMove = value; } }
+
     void Awake()
     {
 
         instance = this;
+        canMove = true;
     }
     void Start()
     {
