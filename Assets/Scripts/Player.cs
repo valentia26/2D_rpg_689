@@ -44,6 +44,8 @@ public class Player : MonoBehaviour
     }
     private void Move()
     {
+        if (!canMove)
+            return;
         moveValue = moveAction.ReadValue<Vector2>();
         rb.linearVelocity = moveValue * moveSpeed;
 
